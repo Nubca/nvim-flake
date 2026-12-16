@@ -23,9 +23,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "f19235128534436669aa6432402774e63e3e5319",
-      "url": "https://github.com/nvim-neorocks/lz.n/archive/f19235128534436669aa6432402774e63e3e5319.tar.gz",
-      "hash": "sha256-rAwEQwVw4Aj94DhBSpCbnHaf/VN8ANz1kREswIZcyTA="
+      "revision": "21f53dc92baea7875cc4b6dd4e63a265e38b47d4",
+      "url": "https://github.com/nvim-neorocks/lz.n/archive/21f53dc92baea7875cc4b6dd4e63a265e38b47d4.tar.gz",
+      "hash": "sha256-WQlRVHUT5PNX0MaQRT0c4oXWb81ZVACXVQGE6Y7X6yg="
     },
     "nvim-treesitter": {
       "type": "Git",
