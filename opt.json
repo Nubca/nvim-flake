@@ -220,9 +220,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "f196f193519c804a86a0bf84d31663c3e80f6625",
-      "url": "https://github.com/neovim/nvim-lspconfig/archive/f196f193519c804a86a0bf84d31663c3e80f6625.tar.gz",
-      "hash": "sha256-nQDbHD1Pu3GeyKj3/DTAfKRDEigRdNgxtEIgF45JGow="
+      "revision": "6658acf2ccc5234cc779207df69e0c82abb6b5f4",
+      "url": "https://github.com/neovim/nvim-lspconfig/archive/6658acf2ccc5234cc779207df69e0c82abb6b5f4.tar.gz",
+      "hash": "sha256-7IMGECXlBc6icomhfLHE7F5yf/faQCVDVwqWwcHxWQI="
     },
     "nvim-navic": {
       "type": "Git",
