@@ -23,9 +23,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "21f53dc92baea7875cc4b6dd4e63a265e38b47d4",
-      "url": "https://github.com/nvim-neorocks/lz.n/archive/21f53dc92baea7875cc4b6dd4e63a265e38b47d4.tar.gz",
-      "hash": "sha256-WQlRVHUT5PNX0MaQRT0c4oXWb81ZVACXVQGE6Y7X6yg="
+      "revision": "a1cc287fd5b099c3fc48e7a1f906f40db171af50",
+      "url": "https://github.com/nvim-neorocks/lz.n/archive/a1cc287fd5b099c3fc48e7a1f906f40db171af50.tar.gz",
+      "hash": "sha256-xn+sHmKiK5E3lqKm8EIPTGR+8Rgt3QlyagZDU5bfIWQ="
     },
     "nvim-treesitter": {
       "type": "Git",
@@ -65,9 +65,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "5c7b0263797dfd1bd6202f2b219f3b53a80b2187",
-      "url": "https://github.com/nvim-treesitter/nvim-treesitter-textobjects/archive/5c7b0263797dfd1bd6202f2b219f3b53a80b2187.tar.gz",
-      "hash": "sha256-5f2oiz/c/7/cIj+AUaFuB+sm7ZAfwoQeY4r3+XfUDrI="
+      "revision": "34c0fd669f59b4e4f3d5d0e35989007cce9d7a4c",
+      "url": "https://github.com/nvim-treesitter/nvim-treesitter-textobjects/archive/34c0fd669f59b4e4f3d5d0e35989007cce9d7a4c.tar.gz",
+      "hash": "sha256-r/v391J0AJM+YC18pepI7bM2OBq3PaKSaMb8onXaR8o="
     },
     "nvim-ts-context-commentstring": {
       "type": "Git",
@@ -104,9 +104,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "2c883835f5b7b380a0a9e80695c420f7efebdfe4",
-      "url": "https://github.com/bluz71/vim-moonfly-colors/archive/2c883835f5b7b380a0a9e80695c420f7efebdfe4.tar.gz",
-      "hash": "sha256-5Uv9DsUPasnPbBVK6+1WLzZUhV2gcS94CUaQVcds8Uc="
+      "revision": "2b11ac6a8c9c1befac06c0069d0c465991b06340",
+      "url": "https://github.com/bluz71/vim-moonfly-colors/archive/2b11ac6a8c9c1befac06c0069d0c465991b06340.tar.gz",
+      "hash": "sha256-PbgkD73pqsS3PUpfQxI38BDNySVk95ukt3NLQwSOdK0="
     },
     "which-key.nvim": {
       "type": "Git",
