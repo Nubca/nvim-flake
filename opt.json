@@ -87,9 +87,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d",
-      "url": "https://github.com/folke/lazydev.nvim/archive/ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d.tar.gz",
-      "hash": "sha256-Tsg1wNdySi6nK00sq1qDBRkRRlpdMCXVToDJ1SiqnPQ="
+      "revision": "0583847fc59842925555f133113fe920dbce07c8",
+      "url": "https://github.com/folke/lazydev.nvim/archive/0583847fc59842925555f133113fe920dbce07c8.tar.gz",
+      "hash": "sha256-QjcIQxkAOotMKaTS2fOG8P5V+XPYaFx/uG5bER79CTI="
     },
     "lspkind.nvim": {
       "type": "Git",
@@ -155,9 +155,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "d2e984a303db33cf8575201b6a96e29bf757bbcf",
-      "url": "https://github.com/NeogitOrg/neogit/archive/d2e984a303db33cf8575201b6a96e29bf757bbcf.tar.gz",
-      "hash": "sha256-z9dmwmuVDpskHAZ/sPlC/IxiWEbhWOYsUJZMzEfVbiE="
+      "revision": "c0f10e534b0f64518a445d35833b9bc95c224224",
+      "url": "https://github.com/NeogitOrg/neogit/archive/c0f10e534b0f64518a445d35833b9bc95c224224.tar.gz",
+      "hash": "sha256-/ZkLtM99OGgT2gxX8ZJzcpDq6RyMrlaxIY08Utb7JGI="
     },
     "noice.nvim": {
       "type": "Git",
@@ -220,9 +220,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "69e09c3172550c5c345ebdde6e57e9967733c0d9",
-      "url": "https://github.com/neovim/nvim-lspconfig/archive/69e09c3172550c5c345ebdde6e57e9967733c0d9.tar.gz",
-      "hash": "sha256-51Edh2sUZIvmIyTIuZkgJ9ZPPmEqDGf/F48Z79XW+ow="
+      "revision": "f8af3741eff36b4034edcf7f624e461ce3e0d055",
+      "url": "https://github.com/neovim/nvim-lspconfig/archive/f8af3741eff36b4034edcf7f624e461ce3e0d055.tar.gz",
+      "hash": "sha256-lUcqm7vxZIFFESgMHaLe1RGhE8opQCi186xEpzjxl0Y="
     },
     "nvim-navic": {
       "type": "Git",
