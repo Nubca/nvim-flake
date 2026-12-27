@@ -155,9 +155,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "c0f10e534b0f64518a445d35833b9bc95c224224",
-      "url": "https://github.com/NeogitOrg/neogit/archive/c0f10e534b0f64518a445d35833b9bc95c224224.tar.gz",
-      "hash": "sha256-/ZkLtM99OGgT2gxX8ZJzcpDq6RyMrlaxIY08Utb7JGI="
+      "revision": "cb3e8f74556f816341d5f4525aad596d228d52bd",
+      "url": "https://github.com/NeogitOrg/neogit/archive/cb3e8f74556f816341d5f4525aad596d228d52bd.tar.gz",
+      "hash": "sha256-8L1d/cuVa2We9FQqsf17eAJDLMo8DQRZBzXgKWI8LxQ="
     },
     "noice.nvim": {
       "type": "Git",
@@ -194,9 +194,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "10fc361835c856ba4233ef5ea135b919bf3dce97",
-      "url": "https://github.com/MunifTanjim/nui.nvim/archive/10fc361835c856ba4233ef5ea135b919bf3dce97.tar.gz",
-      "hash": "sha256-UJp9A5Qb38ie552wRdHAeA9vm5PFURumYP9wZ83OU7Y="
+      "revision": "a2ef3bb6d871dc920af900fd653b8338f3339920",
+      "url": "https://github.com/MunifTanjim/nui.nvim/archive/a2ef3bb6d871dc920af900fd653b8338f3339920.tar.gz",
+      "hash": "sha256-+7qXHElDdXAzQQqczxFtmJ21K0xWOU7Y0v9PwZNGxTw="
     },
     "nvim-colorizer.lua": {
       "type": "Git",
@@ -220,9 +220,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "f8af3741eff36b4034edcf7f624e461ce3e0d055",
-      "url": "https://github.com/neovim/nvim-lspconfig/archive/f8af3741eff36b4034edcf7f624e461ce3e0d055.tar.gz",
-      "hash": "sha256-lUcqm7vxZIFFESgMHaLe1RGhE8opQCi186xEpzjxl0Y="
+      "revision": "d74c816c4917a3b752adb68b24f82c3900088705",
+      "url": "https://github.com/neovim/nvim-lspconfig/archive/d74c816c4917a3b752adb68b24f82c3900088705.tar.gz",
+      "hash": "sha256-zhDg0ILteToOllzS9sJ5oE2ItBcdRoB+VhmTD8Og+BQ="
     },
     "nvim-navic": {
       "type": "Git",
@@ -356,9 +356,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "6fa6b57cda8459e1e4b2ca34df702f55242f4e4d",
-      "url": "https://github.com/mbbill/undotree/archive/6fa6b57cda8459e1e4b2ca34df702f55242f4e4d.tar.gz",
-      "hash": "sha256-0fSCkozz9UWkkV1PsCCnIimOHsmXw9jLd9/oF9dLjMk="
+      "revision": "4725ab781112592e8cf13e457d4c13a038c9ebd0",
+      "url": "https://github.com/mbbill/undotree/archive/4725ab781112592e8cf13e457d4c13a038c9ebd0.tar.gz",
+      "hash": "sha256-6gIAXBVmIN35kd8at1nGF4l/bwTV6eB9AA+xGHgsSJA="
     },
     "vim-repeat": {
       "type": "GitRelease",
