@@ -1,5 +1,11 @@
 vim.g._ts_force_sync_parsing = true
 
+-- Use the queries shipped with the bundled parsers before the pinned plugin's queries.
+local grammars = vim.fn.globpath(vim.o.packpath, "pack/*/start/nvim-treesitter-grammars", false, true)[1]
+if grammars then
+  vim.opt.runtimepath:prepend(grammars)
+end
+
 local disabled_filetypes = { "markdown", "quarto", "rmd" }
 
 local function disable_treesitter(lang, buf)
